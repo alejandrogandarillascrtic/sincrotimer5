@@ -1,0 +1,5 @@
+{
+  "name": "SincroTimer - Experiencia Colectiva",
+  "description": "Una aplicación de temporizador compartido y sincronizado para estaciones de trabajo grupales, con control centralizado y gestión de fases automática.",
+  "requestFramePermissions": []
+}
